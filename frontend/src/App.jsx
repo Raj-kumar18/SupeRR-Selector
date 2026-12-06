@@ -51,7 +51,7 @@ function Sidebar({ collapsed, setCollapsed }) {
       </div>
 
       {/* Nav */}
-      <nav style={{ flex: 1, padding: '16px 8px' }}>
+      <nav style={{ flex: 1, padding: '18px 8px' }}>
         {NAV.map(({ to, icon: Icon, label }) => (
           <NavLink
             key={to}
