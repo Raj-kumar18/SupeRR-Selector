@@ -90,7 +90,7 @@ st.markdown("""
         display: grid;
         grid-template-columns: repeat(6, 1fr);
         gap: 12px;
-        margin-bottom: 24px;
+        margin-bottom: 20px;
     }
     
     @media (max-width: 1100px) {
